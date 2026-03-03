@@ -1,0 +1,60 @@
+@import 'nav';
+@import 'header';
+@import 'section';
+@import 'button';
+@import 'footer';
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    background-color: #141416;
+    font-family: Poppins;
+}
+a{
+    text-decoration: none;
+font-weight: 700;
+font-size: 14px;
+color: #777E90;
+line-height: 16px;
+letter-spacing: 0%;
+
+}
+p{
+    font-family: Poppins;
+font-weight: 700;
+font-size: 16px;
+color: #777E90;
+line-height: 16px;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+}
+h1{
+ color: #FCFCFD;
+font-weight: 700;
+font-size: 64px;
+line-height: 64px;
+letter-spacing: -2%;
+text-align: center;
+
+}
+.text{
+    text-align: center;
+    padding: 97px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+h5{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 16px;
+color: #FF592C;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+
+}

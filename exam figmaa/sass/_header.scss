@@ -1,0 +1,86 @@
+header{
+padding: 80px 160px;
+p{
+    font-family: Poppins;
+font-weight: 700;
+font-size: 12px;
+color: #777E90;
+line-height: 12px;
+letter-spacing: 0%;
+text-transform: uppercase;
+
+}
+h4{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 16px;
+color: #FCFCFD;
+line-height: 24px;
+letter-spacing: 0%;
+
+}
+.big{
+    display: flex;
+    align-items: start;
+    .second1{
+        display: flex;
+        flex-direction: column;
+        .card1{
+            width: 352px;
+opacity: 1;
+padding-top: 156px;
+
+        }
+        .gorizantal{
+        width: 352px;
+height: 63px;
+justify-content: space-between;
+opacity: 1;
+display: flex;
+padding-top: 20px;
+padding-bottom: 20px;
+box-shadow: 0px -1px 0px 0px #0000001A inset;
+
+
+        }
+    }
+    .second2{
+     width: 256px;
+
+        .card2{
+                  padding: 48px;
+        text-align: center;
+        height: 284px;
+        width: 256px;
+        gap: 32px;
+            margin-top: -90px;
+        }
+        .check{
+            margin-top: -16px;
+      padding: 19px 116px;
+      width: 256px;
+      box-shadow: 0px -1px 0px 0px #0000001A inset;
+        }
+           
+    }
+        .second3{
+     width: 256px;
+
+        .card4{
+                  padding: 48px;
+        text-align: center;
+        height: 284px;
+        width: 256px;
+        gap: 32px;
+            margin-top: -90px;
+        }
+        .check{
+            margin-top: -16px;
+      padding: 19px 116px;
+      width: 256px;
+      box-shadow: 0px -1px 0px 0px #0000001A inset;
+        }
+           
+    }
+}
+}

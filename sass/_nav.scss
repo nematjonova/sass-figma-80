@@ -1,0 +1,21 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+padding: 8px 88px;
+   .links{
+    display: flex;
+    gap: 52px;
+    align-items: center;
+   }
+   .button1{
+ background: 
+linear-gradient(90deg, #FF521C -11.76%, #FF8B4A 100%);
+
+   }
+   .button2{
+    background-color: #885425ED;
+    color:linear-gradient(180deg, rgba(255, 200, 60, 0.7) 0%, rgba(198, 142, 0, 0.7) 69.79%, rgba(255, 255, 255, 0.7) 100%);
+
+   }
+}

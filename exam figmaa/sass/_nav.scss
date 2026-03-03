@@ -1,0 +1,22 @@
+nav{
+    display: flex;
+    align-items: center;
+    gap:84px ;
+    justify-content: center;
+    padding: 48px 160px;
+    .links{
+        display: flex;
+        gap: 40px;
+
+    }
+    .icons{
+        display: flex;
+        gap: 24px;
+    }
+}
+
+    @media (max-width:1024px) {
+       .links{
+        color: black;
+       }
+    }
